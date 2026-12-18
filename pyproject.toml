@@ -1,0 +1,40 @@
+[project]
+name = "maxwell-report"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Arne Van Den Kerchove", email = "arne@vandenkerchove.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "elephant>=1.2.1",
+    "matplotlib>=3.11.2",
+    "notebook>=7.7.0",
+    "pandas>=3.1.2",
+    "pip>=26.3.1",
+    "plotly>=7.2.0",
+    "report-creator>=1.2.6",
+    "scikit-learn>=1.10.0",
+    "spikeinterface>=0.106.1",
+    "spikeutil",
+]
+
+[project.scripts]
+maxwell-report = "maxwell_report:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "doq>=0.10.0",
+    "ipdb>=0.13.13",
+    "pydocstyle>=6.3.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.uv.sources]
+spikeutil = { git = "https://github.com/arnevdk/spikeutil.git" }
