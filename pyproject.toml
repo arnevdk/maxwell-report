@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Arne Van Den Kerchove", email = "arne@vandenkerchove.com" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "elephant>=1.2.1",
     "matplotlib>=3.11.2",
